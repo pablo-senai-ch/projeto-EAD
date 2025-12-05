@@ -1,0 +1,14 @@
+C:\Users\Usuario\Documents\EAD atividade\bin\Debug\net8.0\EAD atividade.exe
+C:\Users\Usuario\Documents\EAD atividade\bin\Debug\net8.0\EAD atividade.deps.json
+C:\Users\Usuario\Documents\EAD atividade\bin\Debug\net8.0\EAD atividade.runtimeconfig.json
+C:\Users\Usuario\Documents\EAD atividade\bin\Debug\net8.0\EAD atividade.dll
+C:\Users\Usuario\Documents\EAD atividade\bin\Debug\net8.0\EAD atividade.pdb
+C:\Users\Usuario\Documents\EAD atividade\obj\Debug\net8.0\EAD atividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\EAD atividade\obj\Debug\net8.0\EAD atividade.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\EAD atividade\obj\Debug\net8.0\EAD atividade.AssemblyInfo.cs
+C:\Users\Usuario\Documents\EAD atividade\obj\Debug\net8.0\EAD atividade.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\EAD atividade\obj\Debug\net8.0\EAD atividade.dll
+C:\Users\Usuario\Documents\EAD atividade\obj\Debug\net8.0\refint\EAD atividade.dll
+C:\Users\Usuario\Documents\EAD atividade\obj\Debug\net8.0\EAD atividade.pdb
+C:\Users\Usuario\Documents\EAD atividade\obj\Debug\net8.0\EAD atividade.genruntimeconfig.cache
+C:\Users\Usuario\Documents\EAD atividade\obj\Debug\net8.0\ref\EAD atividade.dll
